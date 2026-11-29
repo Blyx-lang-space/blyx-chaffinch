@@ -6,6 +6,9 @@ Reconcile sorted collection snapshots without materializing their union. This Bl
 
 A duplicate row should not look like a newly added key. Compare distinct sets and report repeated occurrences separately. [Python, grouping consecutive keys](https://docs.python.org/3/library/itertools.html#itertools.groupby)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-chaffinch](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-chaffinch.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-chaffinch)
+
 ## Reduce sparse worker gradients
 
 Merge sorted sparse gradient sums from two workers, coalesce duplicate coordinates and normalize by the global example count. [Commands and worked example](https://github.com/Rahulchaube1/blyx-chaffinch/blob/v0.2.0/SCALE.md) · [Measurements and source data](https://www.blyx-lang.space/articles/training-in-factors)
