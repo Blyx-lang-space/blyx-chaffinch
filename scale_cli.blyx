@@ -37,7 +37,7 @@ fn ch_read_pairs(path: str) -> vector {
 pub fn scale_command(argv: arglist) -> bool {
     if args_len(argv) == 0 { return false; }
     let cmd = args_at(argv,0);
-    if cmd == "--version" { println!("chaffinch 0.2.2"); return true; }
+    if cmd == "--version" { println!("chaffinch 0.3.0"); return true; }
     if cmd != "reduce" { return false; }
     scale_need(args_len(argv) == 4);
     let count = scale_uint(args_at(argv,1));

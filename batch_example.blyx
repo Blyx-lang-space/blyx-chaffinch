@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(chaffinch_batch_header());
+    println!(chaffinch_batch_record("1,1,2,4\t2,2,3,4"));
+    println!(chaffinch_batch_record("[]\t9,9"));
+}
